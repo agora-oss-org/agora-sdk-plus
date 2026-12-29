@@ -69,8 +69,8 @@ importers:
         version: 18.3.1(react@18.3.1)
     devDependencies:
       '@agora-sdk/react-js':
-        specifier: ^1.7.0
-        version: 1.7.0(@reduxjs/toolkit@2.12.0(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)
+        specifier: ^2.0.0
+        version: 2.0.0(@reduxjs/toolkit@2.12.0(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)
 
   packages/public-read/core:
     dependencies:
@@ -275,15 +275,15 @@ importers:
 
 packages:
 
-  '@agora-sdk/core@1.7.0':
-    resolution: {integrity: sha512-ubqwbawsAe6AUe0XmVYDYOtGqvC+XlEQGL2a6g3DJIdHTM8GGoui1+Xr6yvzT2NI3wLWj8XoxQLoLTKbb2KUCA==}
+  '@agora-sdk/core@2.0.0':
+    resolution: {integrity: sha512-JR9MNKAdXIQ2F/d1XOkZ1hPa7YZjOsEYHLCgWhRE3RWtuuby3yeB+DpvxmJO8EZrFbVlyTjUD4dm+8tsQnX01A==}
     peerDependencies:
       '@reduxjs/toolkit': ^2.0.0
       react: ^18.0.0 || ^19.0.0
       react-redux: ^9.0.0
 
-  '@agora-sdk/react-js@1.7.0':
-    resolution: {integrity: sha512-tOTcSNbzv89tEtDYztQUVkncqL8Q4dZxUjO2VDf5DGeW2kSjZQZJVrW5rT7AHueNBCJijoZZSIUNOF3kRpO1jg==}
+  '@agora-sdk/react-js@2.0.0':
+    resolution: {integrity: sha512-pBP7jmMIRWnUx21DqFeC+WKaKVRNVeEzV9h3Re5PJApncCLY3mcP9i6U5YG780K5snQv56sVdpI+pcW+uL/V5A==}
     peerDependencies:
       '@reduxjs/toolkit': ^2.0.0
       '@types/react': ^18.0.0 || ^19.0.0
@@ -3753,7 +3753,7 @@ packages:
 
 snapshots:
 
-  '@agora-sdk/core@1.7.0(@reduxjs/toolkit@2.12.0(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1))(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)':
+  '@agora-sdk/core@2.0.0(@reduxjs/toolkit@2.12.0(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1))(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)':
     dependencies:
       '@reduxjs/toolkit': 2.12.0(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)
       axios: 1.17.0
@@ -3768,9 +3768,9 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@agora-sdk/react-js@1.7.0(@reduxjs/toolkit@2.12.0(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)':
+  '@agora-sdk/react-js@2.0.0(@reduxjs/toolkit@2.12.0(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)':
     dependencies:
-      '@agora-sdk/core': 1.7.0(@reduxjs/toolkit@2.12.0(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1))(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)
+      '@agora-sdk/core': 2.0.0(@reduxjs/toolkit@2.12.0(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1))(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)
       '@reduxjs/toolkit': 2.12.0(react-redux@9.3.0(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)
       '@types/react': 18.3.31
       react: 18.3.1

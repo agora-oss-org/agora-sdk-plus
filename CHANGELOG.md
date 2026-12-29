@@ -6,6 +6,16 @@ All notable changes to Agora SDK Plus are documented here, following
 
 ## [Unreleased]
 
+## [0.11.2] — 2026-12-28
+
+### Fixed
+
+- **`@agora-sdk/auth-react-js` peer range excluded `@agora-sdk/react-js` 2.x.** The peer was
+  `^1.7.0`, so installing it beside SDK `2.0.0` produced an unmet-peer warning (and a hard failure
+  under strict peer resolution) even though the package works there. Widened to `^1.7.0 || ^2.0.0`
+  and moved the workspace devDependency to `^2.0.0`, so typecheck and the auth unit suite now run
+  against 2.0.0.
+
 ## [0.11.1] — 2026-07-19
 
 ### Fixed
